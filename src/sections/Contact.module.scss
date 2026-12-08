@@ -1,0 +1,52 @@
+@use '../styles/variables' as *;
+@use '../styles/mixins' as *;
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $space-12;
+  text-align: center;
+  padding: $space-16 0;
+
+  @include media-md {
+    padding: $space-12 0;
+    gap: $space-8;
+  }
+}
+
+.content {
+  max-width: 600px;
+}
+
+.title {
+  font-size: $font-size-4xl;
+  font-weight: 700;
+  color: white;
+  margin-bottom: $space-4;
+
+  @include media-lg {
+    font-size: $font-size-3xl;
+  }
+
+  @include media-md {
+    font-size: $font-size-2xl;
+  }
+}
+
+.description {
+  font-size: $font-size-lg;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: $line-height-relaxed;
+  margin: 0;
+
+  @include media-md {
+    font-size: $font-size-base;
+  }
+}
+
+.links {
+  display: flex;
+  justify-content: center;
+}
+

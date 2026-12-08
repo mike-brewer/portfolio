@@ -1,0 +1,19 @@
+@use '../styles/variables' as *;
+
+.container {
+  max-width: $max-width-container;
+  margin: 0 auto;
+  padding-left: $padding-container-sm;
+  padding-right: $padding-container-sm;
+
+  @media (min-width: #{$breakpoint-md}) {
+    padding-left: $padding-container-md;
+    padding-right: $padding-container-md;
+  }
+
+  @media (min-width: #{$breakpoint-lg}) {
+    padding-left: $padding-container-lg;
+    padding-right: $padding-container-lg;
+  }
+}
+

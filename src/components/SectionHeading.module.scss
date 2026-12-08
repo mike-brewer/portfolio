@@ -1,0 +1,39 @@
+@use '../styles/variables' as *;
+@use '../styles/mixins' as *;
+
+.heading {
+  margin-bottom: $space-16;
+
+  @include media-lg {
+    margin-bottom: $space-12;
+  }
+}
+
+.title {
+  font-size: $font-size-4xl;
+  font-weight: 700;
+  line-height: $line-height-tight;
+  margin-bottom: $space-4;
+  color: $color-text-primary;
+
+  @include media-lg {
+    font-size: $font-size-3xl;
+  }
+
+  @include media-md {
+    font-size: $font-size-2xl;
+  }
+}
+
+.subtitle {
+  font-size: $font-size-lg;
+  color: $color-text-secondary;
+  max-width: 600px;
+  line-height: $line-height-relaxed;
+  margin: 0;
+
+  @include media-md {
+    font-size: $font-size-base;
+  }
+}
+

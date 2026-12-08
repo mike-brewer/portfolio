@@ -1,0 +1,58 @@
+@use '../styles/variables' as *;
+@use '../styles/mixins' as *;
+
+.button {
+  @include button-base;
+  gap: $space-2;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+
+  &--primary {
+    background-color: $color-accent;
+    color: white;
+
+    &:hover:not(:disabled) {
+      background-color: $color-accent-hover;
+    }
+  }
+
+  &--secondary {
+    background-color: $color-surface;
+    color: $color-text-primary;
+    border: 1px solid $color-border;
+
+    &:hover:not(:disabled) {
+      background-color: $color-bg-secondary;
+      border-color: $color-text-muted;
+    }
+  }
+
+  &--tertiary {
+    background-color: transparent;
+    color: $color-accent;
+    border: 1px solid $color-accent;
+
+    &:hover:not(:disabled) {
+      background-color: $color-accent;
+      color: white;
+    }
+  }
+
+  &--sm {
+    padding: $space-2 $space-4;
+    font-size: $font-size-sm;
+  }
+
+  &--md {
+    padding: $space-3 $space-6;
+    font-size: $font-size-base;
+  }
+
+  &--lg {
+    padding: $space-4 $space-8;
+    font-size: $font-size-lg;
+  }
+}
+

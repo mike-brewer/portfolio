@@ -1,0 +1,138 @@
+@use '../styles/variables' as *;
+@use '../styles/mixins' as *;
+
+.section {
+  padding: $space-12 0;
+
+  @include media-lg {
+    padding: $space-8 0;
+  }
+
+  @include media-md {
+    padding: $space-8 0;
+  }
+}
+
+.wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $space-12;
+  align-items: center;
+  min-height: auto;
+
+  @include media-lg {
+    gap: $space-12;
+    min-height: auto;
+  }
+
+  @include media-md {
+    grid-template-columns: 1fr;
+    gap: $space-12;
+    min-height: auto;
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: $space-6;
+
+  @include media-md {
+    gap: $space-6;
+  }
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: $space-2;
+}
+
+.label {
+  font-size: $font-size-sm;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: $color-accent;
+  letter-spacing: 0.1em;
+  margin-bottom: $space-2;
+}
+
+.name {
+  font-size: $font-size-5xl;
+  font-weight: 700;
+  line-height: $line-height-tight;
+  letter-spacing: -0.02em;
+  color: $color-text-primary;
+  margin: 0;
+
+  @include media-lg {
+    font-size: $font-size-4xl;
+  }
+
+  @include media-md {
+    font-size: $font-size-3xl;
+  }
+}
+
+.headline {
+  font-size: $font-size-3xl;
+  font-weight: 700;
+  line-height: $line-height-tight;
+  color: $color-accent;
+  margin: 0;
+
+  @include media-lg {
+    font-size: $font-size-2xl;
+  }
+
+  @include media-md {
+    font-size: $font-size-xl;
+  }
+}
+
+.description {
+  font-size: $font-size-lg;
+  line-height: $line-height-relaxed;
+  color: $color-text-secondary;
+  margin: 0;
+  max-width: 600px;
+
+  @include media-md {
+    font-size: $font-size-base;
+  }
+}
+
+.actions {
+  display: flex;
+  gap: $space-4;
+  flex-wrap: wrap;
+
+  @include media-md {
+    flex-direction: column;
+
+    button,
+    a {
+      width: 100%;
+    }
+  }
+}
+
+.headshot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  @include media-md {
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+    border-radius: $radius-xl;
+    display: block;
+    box-shadow: $shadow-lg;
+  }
+}
+

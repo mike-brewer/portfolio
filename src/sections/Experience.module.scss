@@ -1,0 +1,47 @@
+@use '../styles/variables' as *;
+@use '../styles/mixins' as *;
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: $space-8;
+
+  @include media-md {
+    gap: $space-6;
+  }
+}
+
+.item {
+  position: relative;
+  padding-left: $space-12;
+
+  @include media-md {
+    padding-left: $space-8;
+  }
+}
+
+.marker {
+  position: absolute;
+  left: 0;
+  top: $space-4;
+  width: 16px;
+  height: 16px;
+  background-color: $color-accent;
+  border: 3px solid white;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px $color-accent;
+}
+
+.line {
+  position: absolute;
+  left: 7px;
+  top: $space-8;
+  bottom: -$space-8;
+  width: 2px;
+  background-color: $color-border;
+}
+
+.item:last-child .line {
+  display: none;
+}
+

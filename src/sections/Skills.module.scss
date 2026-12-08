@@ -1,0 +1,18 @@
+@use '../styles/variables' as *;
+@use '../styles/mixins' as *;
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $space-12;
+
+  @include media-lg {
+    gap: $space-8;
+  }
+
+  @include media-md {
+    grid-template-columns: 1fr;
+    gap: $space-6;
+  }
+}
+

@@ -1,0 +1,94 @@
+@use '../styles/variables' as *;
+@use '../styles/mixins' as *;
+
+.footer {
+  background-color: $color-dark-bg;
+  color: white;
+  padding: $space-16 0;
+  margin-top: auto;
+
+  @include media-md {
+    padding: $space-12 0;
+  }
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: $space-12;
+  gap: $space-8;
+
+  @include media-md {
+    flex-direction: column;
+    gap: $space-6;
+  }
+}
+
+.left {
+  flex: 1;
+}
+
+.name {
+  font-size: $font-size-lg;
+  font-weight: 600;
+  margin-bottom: $space-2;
+  color: white;
+}
+
+.copyright {
+  font-size: $font-size-sm;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+}
+
+.links {
+  display: flex;
+  gap: $space-6;
+  flex-wrap: wrap;
+
+  @include media-md {
+    width: 100%;
+  }
+}
+
+.link {
+  font-size: $font-size-sm;
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  transition: color $transition-base;
+
+  &:hover {
+    color: white;
+    color: $color-accent;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-accent;
+    outline-offset: 2px;
+  }
+}
+
+.back-to-top {
+  display: block;
+  margin: 0 auto;
+  padding: $space-2 $space-4;
+  background: none;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: rgba(255, 255, 255, 0.85);
+  font-size: $font-size-sm;
+  border-radius: $radius-md;
+  cursor: pointer;
+  transition: all $transition-base;
+
+  &:hover {
+    border-color: rgba(255, 255, 255, 0.6);
+    color: white;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-accent;
+    outline-offset: 2px;
+  }
+}
+

@@ -1,0 +1,46 @@
+@use '../styles/variables' as *;
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: $space-4;
+}
+
+.title {
+  font-size: $font-size-base;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: $color-text-primary;
+  letter-spacing: 0.05em;
+  margin: 0;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $space-2;
+
+  @media (max-width: 768px) {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+.item {
+  padding: $space-2 $space-3;
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  transition: all 150ms ease-in-out;
+
+  &:hover {
+    background-color: $color-accent;
+    color: white;
+    border-color: $color-accent;
+  }
+}
+
