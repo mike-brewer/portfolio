@@ -1,11 +1,12 @@
 import type { EducationEntry } from '../types/index';
+import { resolveAssetPath } from '../utils/assetPath';
 
 export const education: EducationEntry[] = [
   {
     id: 'mba',
     degree: 'Master of Business Administration',
     institution: 'Santa Clara University',
-    logoPath: '/logos/scu_logo.png',
+    logoPath: resolveAssetPath('/logos/scu_logo.png'),
     graduationDate: '2026',
   },
   {
@@ -13,7 +14,7 @@ export const education: EducationEntry[] = [
     degree: 'Bachelor of Science',
     field: 'Computer Science',
     institution: 'Santa Clara University',
-    logoPath: '/logos/scu_logo.png',
+    logoPath: resolveAssetPath('/logos/scu_logo.png'),
     graduationDate: '2017',
   },
 ];

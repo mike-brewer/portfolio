@@ -1,11 +1,12 @@
 import type { ExperienceEntry } from '../types/index';
+import { resolveAssetPath } from '../utils/assetPath';
 
 export const experience: ExperienceEntry[] = [
   {
     id: 'santa-clara-rowing',
     title: 'Associate Head Coach — Women\'s Rowing',
     organization: 'Santa Clara University',
-    logoPath: '/logos/scu_logo.png',
+    logoPath: resolveAssetPath('/logos/scu_logo.png'),
     dates: 'September 16, 2026 — Present',
     location: 'Santa Clara, CA',
     overview:
@@ -30,7 +31,7 @@ export const experience: ExperienceEntry[] = [
     id: 'mens-rowing-coach',
     title: 'Assistant Coach — Men\'s Rowing',
     organization: 'Santa Clara University',
-    logoPath: '/logos/scu_logo.png',
+    logoPath: resolveAssetPath('/logos/scu_logo.png'),
     dates: 'October 1, 2021 — September 15, 2026',
     location: 'Santa Clara, CA',
     overview:
@@ -55,7 +56,7 @@ export const experience: ExperienceEntry[] = [
     id: 'account-analyst',
     title: 'Account Analyst',
     organization: 'System1',
-    logoPath: '/logos/s1-logo.png',
+    logoPath: resolveAssetPath('/logos/s1-logo.png'),
     dates: 'April 14, 2020 — March 13, 2022',
     location: 'Santa Monica, CA',
     overview:
@@ -82,7 +83,7 @@ export const experience: ExperienceEntry[] = [
     id: 'spmb-analyst',
     title: 'Analyst',
     organization: 'SPMB Executive Search',
-    logoPath: '/logos/spmb-logo.png',
+    logoPath: resolveAssetPath('/logos/spmb-logo.png'),
     dates: 'January 8, 2018 - June 30, 2019',
     location: 'San Francisco, CA',
     overview:
