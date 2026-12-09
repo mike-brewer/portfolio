@@ -5,6 +5,7 @@ import { Hero } from './sections/Hero';
 import { About } from './sections/About';
 import { Experience } from './sections/Experience';
 import { Projects } from './sections/Projects';
+import { Packages } from './sections/Packages';
 import { Skills } from './sections/Skills';
 import { Education } from './sections/Education';
 import { Contact } from './sections/Contact';
@@ -12,7 +13,8 @@ import { Contact } from './sections/Contact';
 import { profile } from './data/profile';
 import { navigationItems } from './data/navigation';
 import { experience } from './data/experience';
-import { projects, oneShotProducts } from './data/projects';
+import { projects } from './data/projects';
+import { publishedPackages } from './data/packages';
 import { skillGroups } from './data/skills';
 import { education } from './data/education';
 
@@ -48,7 +50,8 @@ function App() {
         <Hero profile={profile} onScrollToSection={handleScrollToSection} />
         <About />
         <Experience entries={experience} />
-        <Projects projects={projects} oneShotProducts={oneShotProducts} />
+        <Projects projects={projects} />
+        <Packages packages={publishedPackages} />
         <Skills skillGroups={skillGroups} />
         <Education entries={education} />
         <Contact profile={profile} />
